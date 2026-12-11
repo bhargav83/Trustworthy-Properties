@@ -1,0 +1,25 @@
+HTTrack3.52-0 launched on Sat, 05 Dec 2026 10:37:19 at https://trustworthyproperties.in/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://trustworthyproperties.in/#httrack-bundle=trustworthyproperties.in -%L https://trustworthyproperties.in/ -O1 "C:\Users\kaipa\OneDrive\Desktop\Trustworthy Properties" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:37:19	Error: 	Could not include URL list "https://trustworthyproperties.in/": No such file or directory
+10:37:22	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://trustworthyproperties.in/)
+10:37:22	Error: 	"Forbidden" (403) at link https://trustworthyproperties.in/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftrustworthyproperties.in%2F (from https://trustworthyproperties.in/)
+10:37:23	Error: 	"Forbidden" (403) at link https://trustworthyproperties.in/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftrustworthyproperties.in%2F&format=xml (from https://trustworthyproperties.in/)
+10:37:43	Error: 	"Forbidden" (403) at link https://trustworthyproperties.in/wp-json/ (from https://trustworthyproperties.in/)
+10:37:43	Error: 	"Forbidden" (403) at link https://trustworthyproperties.in/wp-json/wp/v2/pages/22066 (from https://trustworthyproperties.in/)
+10:37:43	Error: 	"Forbidden" (403) at link https://trustworthyproperties.in/xmlrpc.php?rsd (from https://trustworthyproperties.in/)
+10:37:43	Error: 	Exit requested by shell or user
+10:37:43	Warning: 	Mirror stopped by user, 3 transfer(s) aborted
+10:37:43	Error: 	Exit requested by shell or user
+10:37:43	Warning: 	Mirror aborted: keeping all previously mirrored files
+
+HTTrack Website Copier/3.52-0 mirror aborted after 24 seconds : 281 links scanned, 118 files written (10020264 bytes overall), 16 files updated [1030496 bytes received at 42937 bytes/sec], 4182469 bytes transferred using HTTP compression in 27 files, ratio 22%, 12.8 requests per connection
+(9 errors, 2 warnings, 0 messages)
+* * MIRROR ABORTED! * *
+The mirror stopped before the end. Start it again with --continue to resume it.
+The cache is kept: nothing has to be restored or deleted by hand.

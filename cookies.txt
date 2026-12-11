@@ -1,0 +1,4 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+trustworthyproperties.in	FALSE	/	FALSE	0	trx_addons_is_retina	1
+.trustworthyproperties.in	TRUE	/	FALSE	1804242629	_fbp	fb.1.1796466629624.444671857945108071
